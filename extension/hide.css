@@ -1,0 +1,48 @@
+ytd-guide-entry-renderer:has(a[title="Shorts"]) {
+	display: none !important;
+}
+ytd-mini-guide-entry-renderer:has(a[title="Shorts"]) {
+	display: none !important;
+}
+ytm-pivot-bar-item-renderer:has(.pivot-shorts) {
+	display: none !important;
+}
+ytd-reel-shelf-renderer {
+	display: none !important;
+}
+ytm-reel-shelf-renderer {
+	display: none !important;
+}
+grid-shelf-view-model:has(a[href^="/shorts/"]) {
+	display: none !important;
+}
+ytd-rich-shelf-renderer[is-shorts] {
+	display: none !important;
+}
+ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]) {
+	display: none !important;
+}
+ytd-rich-item-renderer:has(a[href^="/shorts/"]) {
+	display: none !important;
+}
+ytd-video-renderer:has(a[href^="/shorts/"]) {
+	display: none !important;
+}
+ytd-grid-video-renderer:has(a[href^="/shorts/"]) {
+	display: none !important;
+}
+ytd-compact-video-renderer:has(a[href^="/shorts/"]) {
+	display: none !important;
+}
+yt-lockup-view-model:has(a[href^="/shorts/"]) {
+	display: none !important;
+}
+ytm-video-with-context-renderer:has(a[href^="/shorts/"]) {
+	display: none !important;
+}
+yt-tab-shape[tab-title="Shorts"] {
+	display: none !important;
+}
+ytd-rich-section-renderer:has(ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2) {
+	display: none !important;
+}
