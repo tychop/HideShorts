@@ -4,7 +4,7 @@ A Safari extension for macOS that removes Shorts from YouTube.
 
 ## Install
 
-1. Download `NoShorts.zip` from the latest release.
+1. Download `HideShorts.zip` from the latest release.
 2. Safari → Settings → Developer → Add Temporary Extension… and select the zip.
 3. Enable **HideShorts** under Extensions and allow it on youtube.com.
 

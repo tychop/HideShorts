@@ -23,5 +23,5 @@ jobs:
             echo "$tag already released"
             exit 0
           fi
-          (cd extension && zip -r ../NoShorts.zip . -x '*.DS_Store')
-          gh release create "$tag" NoShorts.zip --target "$GITHUB_SHA" --title "$tag" --generate-notes
+          (cd extension && zip -r ../HideShorts.zip . -x '*.DS_Store')
+          gh release create "$tag" HideShorts.zip --target "$GITHUB_SHA" --title "$tag" --generate-notes

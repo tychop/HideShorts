@@ -20,8 +20,8 @@ After installing, enable HideShorts in Safari > Settings > Extensions and allow 
 
 HideShorts is not affiliated with or endorsed by YouTube or Google.
 
-**Privacy Policy URL:** https://github.com/tychop/NoShorts/blob/main/PRIVACY.md
-**Support URL:** https://github.com/tychop/NoShorts/issues
+**Privacy Policy URL:** https://github.com/tychop/HideShorts/blob/main/PRIVACY.md
+**Support URL:** https://github.com/tychop/HideShorts/issues
 
 **App privacy answer:** Data Not Collected
 
