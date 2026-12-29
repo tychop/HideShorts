@@ -1,6 +1,6 @@
 # App Store listing
 
-**Name:** NoShorts
+**Name:** HideShorts
 **Subtitle:** Watch videos without Shorts
 **Category:** Productivity
 **Price:** Free
@@ -10,15 +10,15 @@
 Hide Shorts and keep the videos you came for.
 
 **Description:**
-NoShorts removes Shorts from YouTube in Safari.
+HideShorts removes Shorts from YouTube in Safari.
 
 - Hides Shorts in the sidebar, home feed, search, subscriptions and channel pages
 - Opens Shorts links in the normal video player
 - No settings, no tracking, no data collection
 
-After installing, enable NoShorts in Safari > Settings > Extensions and allow it on youtube.com.
+After installing, enable HideShorts in Safari > Settings > Extensions and allow it on youtube.com.
 
-NoShorts is not affiliated with or endorsed by YouTube or Google.
+HideShorts is not affiliated with or endorsed by YouTube or Google.
 
 **Privacy Policy URL:** https://github.com/tychop/NoShorts/blob/main/PRIVACY.md
 **Support URL:** https://github.com/tychop/NoShorts/issues

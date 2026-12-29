@@ -1,7 +1,7 @@
 {
 	"manifest_version": 3,
-	"name": "No Shorts",
-	"version": "1.1",
+	"name": "HideShorts",
+	"version": "1.2",
 	"description": "Removes Shorts from YouTube.",
 	"content_scripts": [
 		{
