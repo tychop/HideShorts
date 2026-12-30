@@ -10,6 +10,13 @@ A Safari extension for macOS that removes Shorts from YouTube.
 
 Safari removes temporary extensions after 24 hours or when you quit.
 
+## Build the app
+
+The Mac App Store app lives in `app/` and bundles the files in `extension/`.
+
+- Run it locally: open `app/HideShorts.xcodeproj` and press Run.
+- Upload to App Store Connect: raise `CURRENT_PROJECT_VERSION` (and `MARKETING_VERSION` to match the manifest) in the project, then run `app/upload.sh`.
+
 ## Release
 
 Raise `version` in `extension/manifest.json` and push to `main`.
